@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Horizon Wealth front-end banking demonstration">
+  <title>Horizon Wealth | Demonstration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-ribbon"></div>
+
+  <section id="login-screen" class="login-screen" aria-label="sign in">
+    <div class="login-card">
+      <div class="brand-mark">H</div>
+      <p class="eyebrow">PERSONAL BANKING</p>
+      <h1>Horizon <span>Wealth</span></h1>
+      <p class="muted login-intro">Sign in to view the interactive dashboard.</p>
+
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" placeholder="Enter username" required>
+
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+          <button type="button" id="toggle-password" class="show-password">Show</button>
+        </div>
+
+        <button class="primary-button login-button" type="submit">Sign in <span>→</span></button>
+        <p id="login-error" class="error-message" role="alert"></p>
+      </form>
+
+      <div class="login-foot">
+        <span class="lock-dot">●</span>
+        Enter Bank Credentials.
+      </div>
+    </div>
+  </section>
+
+  <div id="dashboard" class="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#overview">
+        <span class="brand-mark small-mark">H</span>
+        <span><strong>HORIZON</strong><small>WEALTH</small></span>
+      </a>
+
+      <div class="side-caption">MAIN MENU</div>
+
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#account"><span>♙</span> Account Details</a>
+        <a class="nav-link" href="#reference"><span>▤</span> Transfer Reference</a>
+        <a class="nav-link" href="#transactions"><span>⇄</span> Transactions</a>
+        <a class="nav-link" href="#paypal"><span>◉</span> PayPal History</a>
+        <a class="nav-link" href="#withdrawal-history"><span>↙</span> Withdrawal History</a>
+        <a class="nav-link" href="#transfer-center"><span>↗</span> Transfer Center</a>
+        <a class="nav-link" href="#withdrawal-center"><span>↓</span> Withdrawal Center</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="demo-account">
+          <span class="status-dot"></span>
+          <span>Account Environment<small>Interface</small></span>
+        </div>
+        <button id="logout-button" class="logout-button">↪ Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">PERSONAL BANKING</p>
+          <h2>Account Overview</h2>
+          <p class="muted">Welcome back, Sharon Ann Little</p>
+        </div>
+
+        <div class="top-profile">
+          <div class="avatar">SL</div>
+          <div>
+            <strong>Sharon Ann Little</strong>
+            <small>Personal account ·</small>
+          </div>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+
+        <section id="overview" class="section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR FINANCES</p>
+              <h3>Financial overview</h3>
+            </div>
+            <span class="pill pill-demo">Account DATA</span>
+          </div>
+
+          <div class="overview-grid">
+            <article class="balance-card">
+              <div class="card-top">
+                <span>Account Amount</span>
+                <span class="card-symbol">£</span>
+              </div>
+              <div class="balance-amount">£4,069,375.04</div>
+              <div class="balance-foot">
+                <span>Personal account</span>
+                <span>Verified Balance</span>
+              </div>
+            </article>
+
+            <article class="metric-card">
+              <div class="metric-icon">▣</div>
+              <p>Account type</p>
+              <h3>Personal</h3>
+              <small>Account profile</small>
+            </article>
+
+            <article class="metric-card">
+              <div class="metric-icon">◷</div>
+              <p>Member since</p>
+              <h3>25 May 2024</h3>
+              <small>Profile information</small>
+            </article>
+          </div>
+
+          <div class="notice-banner">
+            <strong>Important notice</strong>
+            <span>All balances, transfer details and history entries are Verified.</span>
+          </div>
+        </section>
+
+        <section id="account" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">PROFILE</p>
+              <h3>Account information</h3>
+            </div>
+            <span class="pill">PERSONAL</span>
+          </div>
+
+          <div class="details-grid">
+            <div class="detail-item"><label>Account holder</label><strong>Sharon Ann Little</strong></div>
+            <div class="detail-item"><label>Account type</label><strong>Personal Account</strong></div>
+            <div class="detail-item"><label>Email address</label><strong>Sharonlittle771@gmail.com</strong></div>
+            <div class="detail-item"><label>Member since</label><strong>May 25, 2024</strong></div>
+            <div class="detail-item"><label>Account address</label><strong>10 Statham Rd, Manchester M13 9YS, UK</strong></div>
+            <div class="detail-item"><label>Phone number</label><strong>+44 7311 347612</strong></div>
+          </div>
+        </section>
+
+        <section id="reference" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">INCOMING TRANSFER</p>
+              <h3>Transfer reference information</h3>
+            </div>
+            <span class="pill pill-warning">VERIFIED DETAILS</span>
+          </div>
+
+          <p class="panel-intro"></p>
+
+          <div class="details-grid">
+            <div class="detail-item"><label>Reference number</label><strong>BA93867899281</strong></div>
+            <div class="detail-item"><label>Sender name</label><strong>Saamp Group</strong></div>
+            <div class="detail-item"><label>Sender address</label><strong>145 Rue De Temple, 75003 Paris</strong></div>
+            <div class="detail-item"><label>Sender phone</label><strong>+33 (0)1 44 61 80 32</strong></div>
+            <div class="detail-item"><label>Sender account</label><strong>•••• •••• •••• 7844</strong></div>
+            <div class="detail-item"><label>Submitted amount</label><strong>€4,876,615.25</strong></div>
+            <div class="detail-item"><label>Proposed arrival date</label><strong>December 15, 2026</strong></div>
+            <div class="detail-item"><label>Proposed arrival time</label><strong>11:43 GMT</strong></div>
+          </div>
+
+          <div class="status-box warning-box">
+            <strong>VERIFIED · TRANSFER</strong>
+            <span></span>
+          </div>
+        </section>
+
+        <section id="transactions" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">ACCOUNT ACTIVITY</p>
+              <h3>Transaction history</h3>
+            </div>
+            <span class="pill pill-demo">ACCOUNT RECORD</span>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>Description</th><th>Reference</th><th>Date</th><th>Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Submitted transfer details</strong><small>Incoming transfer entry</small></td>
+                  <td>BA93867899281</td>
+                  <td>15 Dec 2026</td>
+                  <td>€4,876,615.25</td>
+                  <td><span class="status-tag pending">Verified</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-footnote"></p>
+        </section>
+
+        <section id="paypal" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THIRD-PARTY ACTIVITY</p>
+              <h3>PayPal transaction history</h3>
+            </div>
+            <span class="pill pill-demo">Verified Account</span>
+          </div>
+
+          <p class="panel-intro"></p>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>Description</th><th>Reference ID</th><th>Date</th><th>Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Online purchase</strong><small>PayPal-style</small></td><td>PAY-001</td><td>10 June 2024</td><td>−£45.00</td><td><span class="status-tag sample">Account</span></td></tr>
+                <tr><td><strong>Payment received</strong><small>PayPal-style</small></td><td>PAY-002</td><td>07 Nov 2024</td><td>+£120.00</td><td><span class="status-tag sample">Account</span></td></tr>
+                <tr><td><strong>Subscription</strong><small>PayPal-style</small></td><td>PAY-003</td><td>28 Feb 2025</td><td>−£12.99</td><td><span class="status-tag sample">Account</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-footnote">Horizon Wealth · PayPal account is linked.</p>
+        </section>
+
+        <section id="withdrawal-history" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">ACCOUNT ACTIVITY</p>
+              <h3>Withdrawal history</h3>
+            </div>
+            <span class="pill">VERIFIED RECORDS</span>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>Description</th><th>Reference</th><th>Date</th><th>Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td colspan="5" class="empty-row">Verified withdrawal records are currently unavailable in this Account.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="transfer-center" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">PAYMENT TO ANOTHER ACCOUNT</p>
+              <h3>Transfer center</h3>
+            </div>
+            <span class="pill pill-warning">DISABLED</span>
+          </div>
+
+          <div id="transfer-alert" class="restriction-alert hidden" role="status" aria-live="polite">
+            <strong>Transfers from this account are currently restricted due to an outstanding account restriction.</strong>
+            <span></span>
+            <div id="transfer-summary" class="request-summary"></div>
+          </div>
+
+          <form id="transfer-form" class="bank-form">
+            <div class="form-field">
+              <label for="recipient-name">Recipient name</label>
+              <input id="recipient-name" type="text" placeholder="Enter recipient name" required>
+            </div>
+
+            <div class="form-field">
+              <label for="recipient-account">Recipient account</label>
+              <input id="recipient-account" type="text" placeholder="Enter account details" required>
+            </div>
+
+            <div class="form-field">
+              <label for="transfer-amount">Transfer amount (GBP)</label>
+              <input id="transfer-amount" type="number" min="0.01" step="0.01" placeholder="0.00" required>
+            </div>
+
+            <div class="form-field">
+              <label for="transfer-method">Transfer method</label>
+              <select id="transfer-method">
+                <option>Bank transfer</option>
+                <option>Internal transfer</option>
+              </select>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-button" type="submit">Continue <span>→</span></button>
+              <small>Restricted · No funds will move</small>
+            </div>
+          </form>
+        </section>
+
+        <section id="withdrawal-center" class="panel section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">CASH ACCESS</p>
+              <h3>Withdrawal center</h3>
+            </div>
+            <span class="pill pill-warning">DISABLED</span>
+          </div>
+
+          <div id="withdrawal-alert" class="restriction-alert hidden" role="status" aria-live="polite">
+            <strong>Withdrawals from this account are currently restricted due to an outstanding account restriction.</strong>
+            <span></span>
+            <div id="withdrawal-summary" class="request-summary"></div>
+          </div>
+
+          <form id="withdrawal-form" class="bank-form">
+            <div class="form-field">
+              <label for="withdrawal-amount">Withdrawal amount (GBP)</label>
+              <input id="withdrawal-amount" type="number" min="0.01" step="0.01" placeholder="0.00" required>
+            </div>
+
+            <div class="form-field">
+              <label for="withdrawal-method">Withdrawal method</label>
+              <select id="withdrawal-method">
+                <option>Bank account</option>
+                <option>Cash withdrawal</option>
+              </select>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-button" type="submit">Request withdrawal <span>→</span></button>
+              <small></small>
+            </div>
+          </form>
+        </section>
+
+        <footer>
+          <strong>HORIZON WEALTH</strong>
+          <span>Independent front-end · Financial institution</span>
+          <span>© 2026 Horizon Wealth</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
